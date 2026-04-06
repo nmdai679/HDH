@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\HDH (1)-20260406T065054Z-3-001\\HDH (1)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1F525CA4-E84E-43A0-828E-B7A7380950DC}|HDH.csproj|d:\\hdh (1)-20260406t065054z-3-001\\hdh (1)\\ppcpu\\ss_ppcpu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1F525CA4-E84E-43A0-828E-B7A7380950DC}|HDH.csproj|solutionrelative:ppcpu\\ss_ppcpu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F525CA4-E84E-43A0-828E-B7A7380950DC}|HDH.csproj|D:\\HDH (1)-20260406T065054Z-3-001\\HDH (1)\\ppcpu\\ppcpu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F525CA4-E84E-43A0-828E-B7A7380950DC}|HDH.csproj|solutionrelative:ppcpu\\ppcpu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F525CA4-E84E-43A0-828E-B7A7380950DC}|HDH.csproj|D:\\HDH (1)-20260406T065054Z-3-001\\HDH (1)\\ppcpu\\nhapqt_rr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F525CA4-E84E-43A0-828E-B7A7380950DC}|HDH.csproj|solutionrelative:ppcpu\\nhapqt_rr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F525CA4-E84E-43A0-828E-B7A7380950DC}|HDH.csproj|D:\\HDH (1)-20260406T065054Z-3-001\\HDH (1)\\ppcpu\\executiontimelinemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F525CA4-E84E-43A0-828E-B7A7380950DC}|HDH.csproj|solutionrelative:ppcpu\\executiontimelinemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F525CA4-E84E-43A0-828E-B7A7380950DC}|HDH.csproj|D:\\HDH (1)-20260406T065054Z-3-001\\HDH (1)\\ppcpu\\executiontimeline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F525CA4-E84E-43A0-828E-B7A7380950DC}|HDH.csproj|solutionrelative:ppcpu\\executiontimeline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SS_ppcpu.cs [Design]",
+              "DocumentMoniker": "D:\\HDH (1)-20260406T065054Z-3-001\\HDH (1)\\PPCPU\\SS_ppcpu.cs",
+              "RelativeDocumentMoniker": "PPCPU\\SS_ppcpu.cs",
+              "ToolTip": "D:\\HDH (1)-20260406T065054Z-3-001\\HDH (1)\\PPCPU\\SS_ppcpu.cs [Design]",
+              "RelativeToolTip": "PPCPU\\SS_ppcpu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T07:20:21.708Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PPCPU.cs",
+              "DocumentMoniker": "D:\\HDH (1)-20260406T065054Z-3-001\\HDH (1)\\PPCPU\\PPCPU.cs",
+              "RelativeDocumentMoniker": "PPCPU\\PPCPU.cs",
+              "ToolTip": "D:\\HDH (1)-20260406T065054Z-3-001\\HDH (1)\\PPCPU\\PPCPU.cs",
+              "RelativeToolTip": "PPCPU\\PPCPU.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T07:18:21.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NhapQt_RR.cs",
+              "DocumentMoniker": "D:\\HDH (1)-20260406T065054Z-3-001\\HDH (1)\\PPCPU\\NhapQt_RR.cs",
+              "RelativeDocumentMoniker": "PPCPU\\NhapQt_RR.cs",
+              "ToolTip": "D:\\HDH (1)-20260406T065054Z-3-001\\HDH (1)\\PPCPU\\NhapQt_RR.cs",
+              "RelativeToolTip": "PPCPU\\NhapQt_RR.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T07:18:09.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExecutionTimelineManager.cs",
+              "DocumentMoniker": "D:\\HDH (1)-20260406T065054Z-3-001\\HDH (1)\\PPCPU\\ExecutionTimelineManager.cs",
+              "RelativeDocumentMoniker": "PPCPU\\ExecutionTimelineManager.cs",
+              "ToolTip": "D:\\HDH (1)-20260406T065054Z-3-001\\HDH (1)\\PPCPU\\ExecutionTimelineManager.cs",
+              "RelativeToolTip": "PPCPU\\ExecutionTimelineManager.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T07:18:04.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ExecutionTimeline.cs",
+              "DocumentMoniker": "D:\\HDH (1)-20260406T065054Z-3-001\\HDH (1)\\PPCPU\\ExecutionTimeline.cs",
+              "RelativeDocumentMoniker": "PPCPU\\ExecutionTimeline.cs",
+              "ToolTip": "D:\\HDH (1)-20260406T065054Z-3-001\\HDH (1)\\PPCPU\\ExecutionTimeline.cs",
+              "RelativeToolTip": "PPCPU\\ExecutionTimeline.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T07:17:37.195Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
